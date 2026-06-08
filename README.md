@@ -1,12 +1,16 @@
-# 🔧 IntelliSupport
+<h1 align="center">🔧 IntelliSupport</h1>
 
-> Assistente de **suporte técnico para manutenção industrial** que combina **RAG + tool-use**:
-> responde dúvidas técnicas ancoradas numa base de conhecimento (manuais, procedimentos de
-> diagnóstico, histórico de chamados), **classifica chamados** e **consulta o SLA** do cliente.
+<p align="center">
+  <strong>Assistente de suporte técnico para manutenção industrial (RAG + tool-use)</strong>
+</p>
 
-![IntelliSupport Demo](demo.gif)
+<p align="center">
+  <img src="demo.gif" alt="IntelliSupport Demo" width="600"/>
+</p>
 
-**Live demo:** [https://intellisupport.streamlit.app/](https://intellisupport.streamlit.app/)
+<p align="center">
+  <strong>Live demo: <a href="https://intellisupport.streamlit.app/">https://intellisupport.streamlit.app/</a></strong>
+</p>
 
 ---
 
