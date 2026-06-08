@@ -93,6 +93,25 @@ dataset sintético**; com dado real rotulado, subiria.
 
 > Há também um **Dashboard analítico** (Módulo 3 da proposta) na UI: volume, SLA, CSAT e o
 > **% de baixa complexidade** (potencial de deflexão = valor do produto).
+eval: avalia o pipeline RAG com RAGAS (golden set de 10 queries)
+
+- ragas_eval.py: avaliacao reproduzivel (judge Groq 8b + embeddings Gemini)
+- faithfulness=0.86, answer_relevancy=0.81, context_precision=0.94
+- documenta os resultados na secao "Qualidade do RAG" do README
+
+## Qualidade do RAG (RAGAS)
+
+Pipeline RAG avaliado com **RAGAS** sobre um golden set de **10 perguntas técnicas** (com
+ground-truth manual), judge Groq 8b + embeddings Gemini — reproduzível em `ragas_eval.py`:
+
+| Métrica | Valor | O que mede |
+|---|---|---|
+| **faithfulness** | **0.86** | a resposta é fiel ao contexto (não alucina) |
+| **answer_relevancy** | **0.81** | a resposta de fato responde à pergunta |
+| **context_precision** | **0.94** | os trechos recuperados eram relevantes |
+
+O `context_precision=0.94` confirma a qualidade do retrieval (embeddings Gemini + corpus bem
+casado com o domínio). Resultados por pergunta em `ragas_intellisupport.csv`.
 
 ## Setup
 
