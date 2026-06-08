@@ -4,9 +4,9 @@
 > responde dúvidas técnicas ancoradas numa base de conhecimento (manuais, procedimentos de
 > diagnóstico, histórico de chamados), **classifica chamados** e **consulta o SLA** do cliente.
 
-<!-- TODO: cole aqui o GIF da demo (10-15s) — sugestão: mostrar uma pergunta técnica + um cache hit + um chamado classificado. Ferramenta: ScreenToGif (Windows). -->
+![IntelliSupport Demo](demo.gif)
 
-**Live demo:** <!-- TODO: link do Streamlit Cloud após o deploy -->
+**Live demo:** [https://intellisupport.streamlit.app/](https://intellisupport.streamlit.app/)
 
 ---
 
