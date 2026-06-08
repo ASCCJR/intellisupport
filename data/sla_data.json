@@ -1,0 +1,44 @@
+{
+  "MetalForja Industria": {
+    "plano": "Premium",
+    "tempo_resposta_h": 2,
+    "cobertura": "24x7",
+    "prioridade_base": "P1"
+  },
+  "PetroSul Refino": {
+    "plano": "Premium",
+    "tempo_resposta_h": 2,
+    "cobertura": "24x7",
+    "prioridade_base": "P1"
+  },
+  "AlimentosBoaVista": {
+    "plano": "Standard",
+    "tempo_resposta_h": 8,
+    "cobertura": "8x5",
+    "prioridade_base": "P2"
+  },
+  "TexBrasil Tecelagem": {
+    "plano": "Standard",
+    "tempo_resposta_h": 8,
+    "cobertura": "8x5",
+    "prioridade_base": "P3"
+  },
+  "CimentoSerra": {
+    "plano": "Premium",
+    "tempo_resposta_h": 4,
+    "cobertura": "12x6",
+    "prioridade_base": "P2"
+  },
+  "PlasticosNorte": {
+    "plano": "Basico",
+    "tempo_resposta_h": 24,
+    "cobertura": "8x5",
+    "prioridade_base": "P3"
+  },
+  "Aguasdo Vale Saneamento": {
+    "plano": "Standard",
+    "tempo_resposta_h": 8,
+    "cobertura": "12x6",
+    "prioridade_base": "P2"
+  }
+}

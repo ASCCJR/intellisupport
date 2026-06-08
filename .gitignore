@@ -1,0 +1,18 @@
+.env
+.env.local
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+.ipynb_checkpoints/
+
+# Dados e cache
+data/chroma/
+data/cache/
+data/chamados_estruturados.csv
+*.log
+docs/
+
+# Eval results — descomente para versionar
+# evals/results-*.json
